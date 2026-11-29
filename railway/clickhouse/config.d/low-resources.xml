@@ -1,0 +1,9 @@
+<clickhouse>
+    <mark_cache_size>524288000</mark_cache_size>
+    <max_server_memory_usage_to_ram_ratio>0.75</max_server_memory_usage_to_ram_ratio>
+    <max_concurrent_queries>8</max_concurrent_queries>
+    <merge_tree>
+        <merge_max_block_size>2048</merge_max_block_size>
+        <max_bytes_to_merge_at_max_space_in_pool>1073741824</max_bytes_to_merge_at_max_space_in_pool>
+    </merge_tree>
+</clickhouse>

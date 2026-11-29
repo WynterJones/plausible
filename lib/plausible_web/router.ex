@@ -376,6 +376,13 @@ defmodule PlausibleWeb.Router do
     end
   end
 
+  scope "/api/v1/wynter", PlausibleWeb.Api do
+    pipe_through :external_api
+
+    get "/sites", WynterSitesController, :index
+    post "/sites", WynterSitesController, :create
+  end
+
   scope "/api", PlausibleWeb do
     scope [] do
       pipe_through :external_api

@@ -1048,3 +1048,10 @@ unless s3_disabled? do
 end
 
 config :plausible, Plausible.Cache.Adapter, sessions: [partitions: 100]
+
+config :plausible, :wynter_provisioning,
+  token: get_var_from_path_or_env(config_dir, "WYNTER_PROVISION_TOKEN"),
+  owner_email: get_var_from_path_or_env(config_dir, "WYNTER_OWNER_EMAIL"),
+  owner_name: get_var_from_path_or_env(config_dir, "WYNTER_OWNER_NAME", "Wynter Jones"),
+  owner_password: get_var_from_path_or_env(config_dir, "WYNTER_OWNER_PASSWORD"),
+  default_timezone: get_var_from_path_or_env(config_dir, "WYNTER_DEFAULT_TIMEZONE", "America/Toronto")
